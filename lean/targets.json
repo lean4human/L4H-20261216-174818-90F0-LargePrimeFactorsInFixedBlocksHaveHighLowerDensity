@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-174818-90F0-LargePrimeFactorsInFixedBlocksHaveHighLowerDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2bc1b1a588e187c444e49bb72a2646386083f3dbac6967c201da66353752f52e",
+      "source": {
+        "revision": "09538eeb46d2dbfe660f93da97b68c6bbd6b7604",
+        "path": "README.md",
+        "sha256": "d7af5b0ce9f442c70122c904387a06c7012c7f3fa04c35c8febd6c9289f5af4a",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 6, Some problems on sieve methods, item 2, printed page 107.",
+        "prior_credit": "Paul Erdős posed the general question and wrote that he could handle the case where the exponent parameter equals one half. The survey gives no proof of that case. Przemek Chojecki posted the later written argument for the lower-density statement, crediting GPT-5.5 Pro. The argument applies the short-interval theorem of Kaisa Matomäki and Maksym Radziwiłł."
+      },
+      "reading": {
+        "en": {
+          "statement": "Given positive reals $\\varepsilon$ and $\\eta$, does there exist a fixed positive integer $k$ such that the positive integers $n$ for which at least one of $n+1,\\ldots,n+k$ has a prime divisor strictly greater than $n^{1-\\varepsilon}$ have lower natural density strictly greater than $1-\\eta$?\n\nEquivalently, is there such a $k$ for which\n$$\n\\liminf_{N\\to\\infty}\\frac{\\#\\{1\\le n\\le N:\\exists i,p,\\ 1\\le i\\le k,\\ p\\text{ is prime},\\ p\\mid(n+i),\\ p>n^{1-\\varepsilon}\\}}{N}>1-\\eta?\n$$",
+          "title": "Erdős Problem 1201 on the lower density of large prime factors in consecutive integers",
+          "value": "This makes the order of choices precise. A single length is fixed before counting starting integers, and the limiting lower proportion must exceed the stated bound."
+        },
+        "zh": {
+          "statement": "给定正实数 $\\varepsilon$ 和 $\\eta$，是否存在一个固定的正整数 $k$，使得在 $n+1,\\ldots,n+k$ 中至少有一个数含有严格大于 $n^{1-\\varepsilon}$ 的素因子的正整数 $n$，其下自然密度严格大于 $1-\\eta$？\n\n等价地，是否存在这样的 $k$，使得\n$$\n\\liminf_{N\\to\\infty}\\frac{\\#\\{1\\le n\\le N:\\exists i,p,\\ 1\\le i\\le k,\\ p\\text{ 为素数},\\ p\\mid(n+i),\\ p>n^{1-\\varepsilon}\\}}{N}>1-\\eta?\n$$",
+          "title": "埃尔德什第 1201 题关于连续整数中出现大素因子的下自然密度",
+          "value": "这一形式化明确了选取顺序。开始计数前先固定区间长度，再要求满足条件的起点比例的下极限严格超过指定下界。"
+        }
+      }
+    }
+  }
 }
